@@ -1,5 +1,7 @@
 # Cirrus
 
+[Support on Ko-fi](https://ko-fi.com/aveycole) | [Buy Me a Coffee](https://buymeacoffee.com/aveycole)
+
 A calm, animated weather app for Windows.
 
 - **A living sky:** procedural clouds, sun glow and rays, stars, the real moon phase, aurora, fog, rain, snow and lightning, all drawn to match the current conditions and time of day.
@@ -31,3 +33,12 @@ It compiles with the C# compiler from Visual Studio 2017 Build Tools if present,
 | `WeatherIcons.cs` | Condition icons |
 | `SettingsStore.cs` | Settings persistence |
 | `MakeIcon.cs` | Generates the app icon |
+
+## Support
+<p align="center">
+  <img src="assets/cheddar-butt.jpg" width="260" alt="Gray and white cat yawning among dry oak leaves"><br>
+  <em>Cheddar Butt</em>
+</p>
+<p align="center">
+  <a href="https://ko-fi.com/aveycole">Support on Ko-fi</a> | <a href="https://buymeacoffee.com/aveycole">Buy Me a Coffee</a>
+</p>
