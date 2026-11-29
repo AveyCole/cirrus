@@ -1,0 +1,3 @@
+# build output (Cirrus.exe ships in Releases)
+*.exe
+*.pdb
